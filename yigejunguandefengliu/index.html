@@ -1,0 +1,855 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一个军官的风流军民鱼水情_边城军民互助纪实_官兵爱民故事</title>
+<meta name="description" content="记录一个军官的风流军民鱼水情：边城驻军官兵与群众共建互助的真实故事，讲述军民鱼水深情、爱民助民日常与双拥文化，呈现官兵与百姓同心的动人篇章。">
+<meta name="keywords" content="一个军官的风流军民鱼水情,军民鱼水情,军官爱民故事,双拥共建,官兵助民,边城驻军">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="一个军官的风流军民鱼水情_边城军民互助纪实_官兵爱民故事">
+<meta property="og:description" content="边城驻军军官与群众共建互助的纪实故事，讲述军民鱼水深情与双拥文化。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1d4e6b;
+  --brand-dark:#123247;
+  --brand-light:#e6f1f7;
+  --accent:#c8553d;
+  --accent-soft:#f7e3dd;
+  --neutral-900:#1b2430;
+  --neutral-700:#3f4a57;
+  --neutral-500:#6b7684;
+  --neutral-200:#dfe5ec;
+  --neutral-100:#f3f6f9;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(18,50,71,.10);
+  --shadow-hover:0 14px 34px rgba(18,50,71,.18);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--neutral-900);
+  background:var(--neutral-100);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3,h4{line-height:1.35;color:var(--brand-dark);margin:0 0 .6em;}
+p{margin:0 0 1em;}
+ul{margin:0;padding:0;list-style:none;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--neutral-200);
+}
+.header-inner{
+  max-width:var(--maxw);margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.02rem;color:var(--brand-dark);letter-spacing:.5px;
+}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--neutral-200);
+  border-radius:10px;padding:.4rem .75rem;font-size:1.1rem;color:var(--brand-dark);
+}
+.main-nav ul{display:flex;gap:.2rem;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;
+  font-size:.94rem;color:var(--neutral-700);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  background:
+    linear-gradient(120deg,rgba(18,50,71,.92),rgba(29,78,107,.82)),
+    url("https://picsum.photos/seed/junminheyi/1600/900") center/cover no-repeat;
+  color:#fff;padding:4.2rem 1.2rem 4.6rem;
+}
+.hero-inner{max-width:var(--maxw);margin:0 auto;display:grid;gap:2rem;grid-template-columns:1.15fr .85fr;align-items:center;}
+.hero h1{color:#fff;font-size:clamp(1.7rem,3.4vw,2.7rem);margin-bottom:.6rem;letter-spacing:.5px;}
+.hero .lead{font-size:1.05rem;color:#e8f1f7;max-width:36em;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem;}
+.hero-tags span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.28rem .8rem;border-radius:999px;font-size:.85rem;color:#f2f8fb;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.22);}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.12);}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.2rem;
+}
+.hero-card img{border-radius:10px;margin-bottom:.9rem;}
+.hero-card p{font-size:.88rem;color:#dbe8f0;margin:0;}
+
+/* Sections */
+section{padding:3.4rem 1.2rem;}
+.wrap{max-width:var(--maxw);margin:0 auto;}
+.section-head{max-width:46em;margin-bottom:1.9rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+  color:var(--accent);background:var(--accent-soft);padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);}
+.section-head p{color:var(--neutral-500);}
+.alt-bg{background:var(--white);}
+
+/* Grid cards */
+.grid{display:grid;gap:1.3rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--white);border:1px solid var(--neutral-200);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bfd4e2;}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+.card-body{padding:1.1rem;}
+.card-body h3{font-size:1.06rem;margin-bottom:.4rem;}
+.card-body p{font-size:.92rem;color:var(--neutral-700);margin-bottom:.9rem;}
+.card-meta{display:flex;flex-wrap:wrap;gap:.45rem;font-size:.78rem;color:var(--neutral-500);margin-bottom:.5rem;}
+.chip{background:var(--brand-light);color:var(--brand);padding:.14rem .6rem;border-radius:999px;font-weight:600;}
+
+/* Interactions */
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.4rem;}
+.act{
+  border:1px solid var(--neutral-200);background:var(--neutral-100);color:var(--neutral-700);
+  border-radius:9px;padding:.35rem .7rem;font-size:.82rem;font-weight:600;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.act:hover{background:var(--brand-light);border-color:#bfd4e2;transform:translateY(-1px);}
+.act.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);}
+.act.saved{background:#e6f6ec;border-color:#4c9a6a;color:#2f7d52;}
+.act.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* Filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem;}
+.search-wrap{position:relative;flex:1 1 240px;max-width:340px;}
+.search-wrap input{
+  width:100%;padding:.62rem .9rem;border-radius:11px;border:1px solid var(--neutral-200);
+  font-size:.95rem;color:var(--neutral-900);background:var(--white);
+}
+.tag-btn{
+  border:1px solid var(--neutral-200);background:var(--white);color:var(--neutral-700);
+  padding:.45rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand);}
+.tag-btn.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.empty-hint{
+  display:none;padding:1.2rem;text-align:center;color:var(--neutral-500);
+  background:var(--white);border:1px dashed var(--neutral-200);border-radius:var(--radius);
+}
+.empty-hint.show{display:block;}
+
+/* Timeline / story */
+.story-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:start;}
+.story-figure{border-radius:var(--radius);overflow:hidden;border:1px solid var(--neutral-200);background:#fff;}
+.story-figure figcaption{padding:.7rem .9rem;font-size:.82rem;color:var(--neutral-500);}
+.timeline li{
+  position:relative;padding:.1rem 0 .1rem 1.5rem;margin-bottom:1rem;
+  border-left:2px solid var(--brand-light);
+}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.65rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 2px var(--accent-soft);
+}
+.timeline b{color:var(--brand-dark);}
+.timeline span{font-size:.92rem;color:var(--neutral-700);display:block;}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.stat{
+  background:var(--white);border:1px solid var(--neutral-200);border-radius:var(--radius);
+  padding:1.2rem;text-align:center;transition:transform .2s,box-shadow .2s;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.stat strong{display:block;font-size:1.75rem;color:var(--accent);line-height:1.2;}
+.stat span{font-size:.86rem;color:var(--neutral-500);}
+
+/* FAQ */
+.faq-item{
+  background:var(--white);border:1px solid var(--neutral-200);border-radius:12px;
+  margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .ico{flex:0 0 auto;color:var(--accent);font-weight:800;transition:transform .2s;}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--neutral-700);font-size:.94rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* Join / contact */
+.join{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:2.2rem 1.6rem;
+}
+.join h2{color:#fff;}
+.join p{color:#dbe8f0;}
+.join-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.1rem;}
+
+/* Footer */
+.site-footer{background:var(--brand-dark);color:#cddde8;padding:2.6rem 1.2rem 1.4rem;}
+.footer-grid{max-width:var(--maxw);margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer a{color:#cddde8;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.site-footer li{margin-bottom:.4rem;font-size:.9rem;}
+.footer-bottom{
+  max-width:var(--maxw);margin:1.6rem auto 0;padding-top:1rem;
+  border-top:1px solid rgba(255,255,255,.16);font-size:.82rem;color:#9fb9cb;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--neutral-900);color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+  max-width:86vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,50,71,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:150;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 18px 50px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem;}
+.modal label{display:block;font-size:.86rem;color:var(--neutral-700);margin:.7rem 0 .3rem;font-weight:600;}
+.modal input,.modal textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--neutral-200);border-radius:10px;
+  font-family:inherit;font-size:.94rem;
+}
+.modal .modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.1rem;}
+
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.05rem;display:grid;place-items:center;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{transform:translateY(-3px);background:var(--brand-dark);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .hero-inner{grid-template-columns:1fr;}
+  .story-grid{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--neutral-200);
+    padding:.6rem 1.2rem 1rem;box-shadow:0 12px 24px rgba(18,50,71,.12);
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .main-nav a{padding:.6rem .7rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.4rem 1rem;}
+  .hero{padding:2.8rem 1rem 3.2rem;}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr;}
+  .logo{font-size:.92rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="一个军官的风流军民鱼水情 首页">
+      <span class="logo-mark" aria-hidden="true">军</span>
+      一个军官的风流军民鱼水情
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story" class="active">鱼水缘起</a></li>
+        <li><a href="#people">人物志</a></li>
+        <li><a href="#news">双拥资讯</a></li>
+        <li><a href="#practice">助民实践</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">参与共建</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">边城驻军 · 双拥纪实</span>
+        <h1 id="heroTitle">一个军官的风流军民鱼水情：把营门开成百姓的院门</h1>
+        <p class="lead">从戍边执勤到山地救援，从乡道修桥到助学兴教，一位驻守边城的军官用八年时间把“鱼水”二字写进了日常。这里记录他与群众之间的双向奔赴，也记录一支驻军部队与一座小城的长久情谊。</p>
+        <div class="hero-tags">
+          <span>军民鱼水情</span>
+          <span>军官爱民故事</span>
+          <span>双拥共建</span>
+          <span>官兵助民</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#story">阅读真实纪实</a>
+          <a class="btn btn-ghost" href="#join">参与共建行动</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <img src="https://picsum.photos/seed/junminhero/720/460" alt="边城驻军军官与当地村民一同行走在山间乡道上" loading="lazy">
+        <p>“军装穿在身上，百姓的事就不能只挂在嘴上。”这是驻边部队上尉陈砺常说的话，也是本文记述的起点。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section id="story" class="alt-bg" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">缘起</span>
+        <h2 id="storyTitle">一个军官的风流军民鱼水情，是怎么开始的</h2>
+        <p>八年前，陈砺所在部队进驻这座位于群山之间的边境小城。驻地村庄道路泥泞，村小学屋顶漏雨，冬季水源紧张。最初的“军民鱼水情”并无动人情节，只是一次次踩进泥里、一桶桶把水挑到村口。</p>
+      </div>
+      <div class="story-grid">
+        <div>
+          <p>入秋后的第一场大雨，把通往村庄的土路冲出了半米深的沟。村民推着载满山货的三轮车在坡底打滑，陈砺带着一个班的战士上前推车，把三十多袋核桃和药材一袋一袋扛上坡顶。那天傍晚，村支书把一碗热姜汤递到他手里，说了句“你们真不是外人”，这句话后来被他记在笔记本第一页。</p>
+          <p>此后，官兵与村民之间形成了不成文的约定：农忙时去地里帮忙抢收，雨雪天先修通村道，逢节日去探望独居老人，开学季为困难学生准备书包文具。这些事单看起来都很小，但年复一年地做下来，就成了一种默契。所谓军民鱼水情，从来不是一句口号，而是彼此需要时，第一时间出现在对方门口。</p>
+          <p>村民们给的回报同样朴素：每逢新兵下连，村里会自发送来新鲜蔬菜；部队演练晚归，村口总有几盏灯亮着；战士家里有难处，村民也会悄悄凑上一点。这种双向的照应，让“拥军”和“爱民”不再是两个并列的词，而是同一件事的两面。</p>
+          <p>为了让这些经历不再散落，部队与镇文化站把故事整理成册，并设立荣誉墙，记录每一次救援、每一场助学、每一年修路。墙上没有华丽的辞藻，只有时间、地点、人物和一件具体的事——这恰恰是军民鱼水情最可信的样子。</p>
+        </div>
+        <figure class="story-figure">
+          <img src="https://picsum.photos/seed/junminroad/760/520" alt="官兵与村民一起修整通往村小学的山间道路" loading="lazy">
+          <figcaption>通往村小学的山道在雨季塌方，官兵与村民共同抢修，前后历时四天。</figcaption>
+        </figure>
+      </div>
+      <ul class="timeline" style="margin-top:2rem;">
+        <li><b>2018 年 · 初识</b><span>部队进驻小城，官兵在雨季抢修通村道路，第一次与村民并肩劳动。</span></li>
+        <li><b>2020 年 · 连线</b><span>村小学改造，官兵捐建图书角，与山外学校建立线上课堂。</span></li>
+        <li><b>2022 年 · 守望</b><span>暴雨导致山体滑坡，连队连夜转移独居老人 17 名，无一伤亡。</span></li>
+        <li><b>2024 年 · 共育</b><span>军地共建“鱼水课堂”，村民走进营区体验国防教育，官兵进村开展技能培训。</span></li>
+        <li><b>2026 年 · 常青</b><span>八年助学计划累计资助学生 96 名，其中 11 人考取军警院校。</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- People -->
+  <section id="people" aria-labelledby="peopleTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">人物志</span>
+        <h2 id="peopleTitle">那些被写进鱼水情里的人</h2>
+        <p>一段军民鱼水情从来不是一个人的故事。下面几位，是这条线索上最常被提起的名字。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <img src="https://picsum.photos/seed/officer/600/400" alt="驻边部队军官陈砺在村口与村民交谈" loading="lazy">
+          <div class="card-body">
+            <h3>陈砺 · 驻边军官</h3>
+            <p>连队主官，八年里参与救援 30 余次，笔记本里记着全村 200 多户的困难清单。村民叫他“老陈”，战士叫他“砺哥”。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/laopod/600/401" alt="村口杂货店老人李清和与官兵聊天的场景" loading="lazy">
+          <div class="card-body">
+            <h3>李清和 · 村口杂货店主</h3>
+            <p>每逢部队夜间演练归来，他的店门口总留一盏灯。八年来他给官兵留过的热水，多到自己也记不清。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/teacher/600/402" alt="村小学教师周静带领学生朗读课文" loading="lazy">
+          <div class="card-body">
+            <h3>周静 · 村小学教师</h3>
+            <p>与连队共同搭建线上课堂，把国防教育、安全常识带进课堂，也把山里孩子的作文带到了营区黑板报上。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/soldier/600/403" alt="年轻战士王野在装备库整理携行器材" loading="lazy">
+          <div class="card-body">
+            <h3>王野 · 装备骨干</h3>
+            <p>在暴雨救援中连续作业 19 小时，背出两名被困群众。被村民问起姓名时，他只说“军人”。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" class="alt-bg" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">双拥资讯</span>
+        <h2 id="newsTitle">军民鱼水情资讯速递：可检索、可筛选</h2>
+        <p>输入关键词或点击标签，可以快速找到你关心的军官爱民故事与双拥共建动态。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-wrap">
+          <label class="sr-only" for="searchInput" style="position:absolute;left:-9999px;">搜索资讯</label>
+          <input id="searchInput" type="search" placeholder="搜索：救援 / 助学 / 军营开放日…" aria-label="搜索双拥资讯">
+        </div>
+        <button class="tag-btn active" data-tag="全部">全部</button>
+        <button class="tag-btn" data-tag="救援">救援</button>
+        <button class="tag-btn" data-tag="助学">助学</button>
+        <button class="tag-btn" data-tag="共建">共建</button>
+        <button class="tag-btn" data-tag="生活">生活</button>
+      </div>
+
+      <div class="grid grid-3" id="newsGrid">
+        <article class="card news-item" data-tags="救援">
+          <img src="https://picsum.photos/seed/news1/640/420" alt="官兵在暴雨夜转移群众，护送老人通过积水路段" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="chip">救援</span><span>2026 年 8 月</span></div>
+            <h3>暴雨中的 17 次背扶</h3>
+            <p>一场持续十小时的强降雨让山坡渗水加剧，连队与村干部连夜转移独居老人。陈砺在齐膝深的水里往返十七趟，把最后一位老人背到安置点时，天已微亮。</p>
+            <div class="actions">
+              <button class="act like-btn" data-count="128">点赞 <span class="like-num">128</span></button>
+              <button class="act save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card news-item" data-tags="助学">
+          <img src="https://picsum.photos/seed/news2/640/421" alt="官兵将书包和文具送到村小学学生手中" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="chip">助学</span><span>2026 年 9 月</span></div>
+            <h3>开学第一课，书包里有张纸条</h3>
+            <p>每只书包里都夹着一张手写纸条，写着祝福，也写着“有困难，找营门口的那个哨兵”。八年助学计划累计资助学生 96 名，其中 11 人后来考取军警院校。</p>
+            <div class="actions">
+              <button class="act like-btn" data-count="96">点赞 <span class="like-num">96</span></button>
+              <button class="act save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card news-item" data-tags="共建">
+          <img src="https://picsum.photos/seed/news3/640/422" alt="村民参观营区国防教育展板，官兵现场讲解" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="chip">共建</span><span>2026 年 10 月</span></div>
+            <h3>营门打开：一次特别的国防教育日</h3>
+            <p>两百多名村民走进营区，看队列、听装备讲解、体验应急救护。孩子们排队摸枪械模型时，一位老人笑着说：“原来我儿子的日常是这样的。”</p>
+            <div class="actions">
+              <button class="act like-btn" data-count="74">点赞 <span class="like-num">74</span></button>
+              <button class="act save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card news-item" data-tags="生活">
+          <img src="https://picsum.photos/seed/news4/640/423" alt="村口小店门口摆着为官兵准备的热水桶" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="chip">生活</span><span>2026 年 11 月</span></div>
+            <h3>村口那盏不熄的灯</h3>
+            <p>杂货店主李清和把店门口的灯换成了更亮的，说“战士们晚归，看得清路”。这个习惯保持八年，也成了许多新兵记忆里最温暖的画面。</p>
+            <div class="actions">
+              <button class="act like-btn" data-count="153">点赞 <span class="like-num">153</span></button>
+              <button class="act save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card news-item" data-tags="共建">
+          <img src="https://picsum.photos/seed/news5/640/424" alt="官兵进村开展家电维修和农机技能培训" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="chip">共建</span><span>2026 年 11 月</span></div>
+            <h3>技能互助：从修水泵到修农机</h3>
+            <p>连队把部队的技术骨干组织起来，每周进村开展一次义务维修和技能培训，帮村民解决农机、电路、水泵的常见故障，也教会了一批年轻村民基本的维修方法。</p>
+            <div class="actions">
+              <button class="act like-btn" data-count="61">点赞 <span class="like-num">61</span></button>
+              <button class="act save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card news-item" data-tags="救援 生活">
+          <img src="https://picsum.photos/seed/news6/640/425" alt="官兵与村民一起清理冬季积雪，恢复村道通行" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="chip">救援</span><span class="chip">生活</span><span>2026 年 12 月</span></div>
+            <h3>雪夜里的一条回家路</h3>
+            <p>入冬第一场大雪压弯了树上枯枝，村道被堵。官兵与村民一起清雪三个小时，赶在放学前打通了孩子回家的路。当天夜里，部队食堂多了一锅村民送来的姜汤。</p>
+            <div class="actions">
+              <button class="act like-btn" data-count="112">点赞 <span class="like-num">112</span></button>
+              <button class="act save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的内容，换个关键词或标签试试。</p>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section aria-labelledby="statsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">八年积累</span>
+        <h2 id="statsTitle">鱼水情深，落在数字上</h2>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>96</strong><span>累计资助学生（名）</span></div>
+        <div class="stat"><strong>30+</strong><span>参与应急救援次数</span></div>
+        <div class="stat"><strong>8</strong><span>连续共建年数</span></div>
+        <div class="stat"><strong>200+</strong><span>常访问户数记录</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Practice -->
+  <section id="practice" class="alt-bg" aria-labelledby="practiceTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">助民实践</span>
+        <h2 id="practiceTitle">把军民鱼水情做成可持续的日常</h2>
+        <p>情绪会过去，机制才会留下。以下几条，是这支驻军与村庄共同摸索出的做法。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <img src="https://picsum.photos/seed/practice1/720/430" alt="官兵与村干部在村委会议室核对困难户帮扶清单" loading="lazy">
+          <div class="card-body">
+            <h3>一、一本清单：谁家有难，账上清楚</h3>
+            <p>连队与村委每月更新一次困难户清单，标注老人健康、学生就读、劳动力外出等情况，逐项对应帮扶措施。清单不公开个人隐私，只在双方之间流转，确保帮扶既精准又体面。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/practice2/720/431" alt="官兵在村口设置的应急器材点检查救生绳和照明设备" loading="lazy">
+          <div class="card-body">
+            <h3>二、一条热线：有事喊得应</h3>
+            <p>村委会与值班室之间保持终端直通，遇到暴雨、火情、急病等情况可第一时间联动。村道上几处风险点标注了应急集合位置，村民和官兵都清楚该往哪儿跑。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/practice3/720/432" alt="连队战士在村小学给孩子们上国防教育课" loading="lazy">
+          <div class="card-body">
+            <h3>三、一间课堂：国防教育有温度</h3>
+            <p>营区与村小学共建课堂，孩子们学习队列与应急救护，官兵也在课堂上了解山里的生活。教育不是单向灌输，孩子的问题常常让官兵重新思考自己守的是什么。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/practice4/720/433" alt="村民与官兵在共建文化墙前合影留念" loading="lazy">
+          <div class="card-body">
+            <h3>四、一面墙：把故事留下来</h3>
+            <p>荣誉墙上贴的是照片与手写说明，谁在哪天做了什么，一目了然。新兵下连第一件事是看墙，村民路过也常常停下来找认识的人。记忆被保存下来，行动才有了延续。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于军民鱼水情的几个常见问题</h2>
+        <p>点击问题可展开查看回答。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">军民鱼水情具体指什么？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">军民鱼水情说的是军队与人民群众之间彼此依靠、彼此照应的关系。它的落点非常具体：救援时谁先到、困难时谁伸手、日常里谁记得谁。本文记录的军官爱民故事，正是这种关系的日常样本。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">军官个人在双拥共建中能起多大作用？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">一位军官的作用往往体现在“把零散变成持续”。他带头做一件小事，战士就会跟着做；他与村委建立固定联系，帮扶就不会因人员调整而中断。个人的坚持，常常会沉淀成部队的机制。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">普通群众可以怎样参与军民共建？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">参与并不需要特殊条件。了解驻地的国防教育安排、在合适的时候给训练中的官兵提供便利、关心村中困难学生，都是很实在的参与方式。关键是长效，而不是一次性的热闹。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">这些故事中的做法可以复制到其他地方吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">机制可以借鉴，内容必须本地化。清单、热线、课堂、荣誉墙是形式，真正起作用的是长期坚持和双方信任。不同地区的资源条件不同，但“面对面、常有往来、说到做到”这条原则是通用的。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="join">
+        <span class="eyebrow" style="background:rgba(255,255,255,.18);color:#fff;">参与共建</span>
+        <h2 id="joinTitle">你身边，也有一个可以续写的鱼水故事</h2>
+        <p>如果你所在单位、学校或社区愿意参与双拥共建，或者发现身边有值得记录的军官爱民故事，欢迎联系我们。所有投稿都会由专人对接，不公开个人信息，也不收取任何费用。</p>
+        <div class="join-actions">
+          <button class="btn btn-primary" id="openSubmit">我要投稿</button>
+          <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <h4>一个军官的风流军民鱼水情</h4>
+      <p style="font-size:.9rem;color:#b9cfdd;max-width:34em;">记录边城驻军官兵与群众的日常互助，呈现军民鱼水情的真实温度，也欢迎更多人续写这份情谊。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#story">鱼水缘起</a></li>
+        <li><a href="#people">人物志</a></li>
+        <li><a href="#news">双拥资讯</a></li>
+        <li><a href="#practice">助民实践</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>关键词</h4>
+      <ul>
+        <li><a href="#story">军民鱼水情</a></li>
+        <li><a href="#people">军官爱民故事</a></li>
+        <li><a href="#news">双拥共建资讯</a></li>
+        <li><a href="#practice">官兵助民实践</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 一个军官的风流军民鱼水情 · 内容为纪实性创作</span>
+    <span>更新日期：2026 年 12 月 3 日</span>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部" title="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitMask" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿：记录身边的鱼水故事</h3>
+    <p style="font-size:.9rem;color:#6b7684;">请简要描述时间、地点和事情经过，我们会安排专人与您联系。</p>
+    <label for="subName">您的称呼</label>
+    <input id="subName" type="text" placeholder="例如：张先生">
+    <label for="subText">故事简述</label>
+    <textarea id="subText" rows="4" placeholder="例如：2026 年 10 月，驻镇部队官兵帮村里抢修水泵…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="closeSubmit" style="color:#3f4a57;border-color:#dfe5ec;">取消</button>
+      <button class="btn btn-primary" id="sendSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 资讯搜索与标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('.news-item'));
+  var emptyHint = document.getElementById('emptyHint');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var tags = item.getAttribute('data-tags') || '';
+      var text = item.textContent.toLowerCase();
+      var tagOk = (currentTag === '全部') || tags.indexOf(currentTag) > -1;
+      var kwOk = kw === '' || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.classList.toggle('show', visible === 0);
+  }
+  searchInput.addEventListener('input', applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('liked')){
+        n = n - 1;
+        btn.classList.remove('liked');
+        showToast('已取消点赞');
+      } else {
+        n = n + 1;
+        btn.classList.add('liked');
+        showToast('感谢点赞，已记录');
+      }
+      btn.setAttribute('data-count', String(n));
+      numEl.textContent = String(n);
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 投稿弹窗 */
+  var submitMask = document.getElementById('submitMask');
+  var openSubmit = document.getElementById('openSubmit');
+  var closeSubmit = document.getElementById('closeSubmit');
+  var sendSubmit = document.getElementById('sendSubmit');
+  openSubmit.addEventListener('click', function(){ submitMask.classList.add('show'); });
+  closeSubmit.addEventListener('click', function(){ submitMask.classList.remove('show'); });
+  submitMask.addEventListener('click', function(e){
+    if(e.target === submitMask) submitMask.classList.remove('show');
+  });
+  sendSubmit.addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    var text = document.getElementById('subText').value.trim();
+    if(!text){
+      showToast('请先填写故事简述');
+      return;
+    }
+    submitMask.classList.remove('show');
+    document.getElementById('subName').value = '';
+    document.getElementById('subText').value = '';
+    showToast((name ? name + '，' : '') + '提交成功，我们会尽快与您联系');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 + 导航高亮 */
+  var backTop = document.getElementById('backTop');
+  var sections = Array.prototype.slice.call(document.querySelectorAll('section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 420);
+    var pos = window.scrollY + 140;
+    var currentId = '';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) currentId = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href').replace('#','');
+      a.classList.toggle('active', href === currentId);
+    });
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "一个军官的风流军民鱼水情",
+  "url": "https://example.com/junmin-yushui",
+  "description": "记录边城驻军军官与群众共建互助的纪实故事，讲述军民鱼水深情与双拥文化。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "一个军官的风流军民鱼水情",
+    "url": "https://example.com"
+  },
+  "about": [
+    {"@type": "Thing", "name": "军民鱼水情"},
+    {"@type": "Thing", "name": "军官爱民故事"},
+    {"@type": "Thing", "name": "双拥共建"}
+  ]
+}
+</script>
+</body>
+</html>
